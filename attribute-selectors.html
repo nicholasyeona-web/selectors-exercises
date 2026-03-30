@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Attribute Selectors</title>
+        <style>
+            a[href="https://google.com"] {
+                color: red;
+                text-decoration: underline;
+            }
+            img [alt="Lamborghini"]{
+                border: 1px solid black;
+            }
+            input[type="text"]{
+                border: 1px solid gray;
+            }
+            a[href*="google"]{
+                color: red;
+                text-decoration: underline;
+            }
+            img[alt^="Lamborghini"]{
+                border: 1px solid black;
+            }
+            a[href$="go to yahoo"]{
+                color: yellow;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <a href="https://google.com">Click me</a>
+            <a href="https://login.yahoo.com/?.src=ym&pspid=159600001&activity=mail-direct&.lang=en-US&.intl=us&.done=https%3A%2F%2Fmail.yahoo.com%2Fd">go to yahoo</a>
+            <img src="https://www.augustman.com/in/gear/motoring/lamborghini-introduces-two-new-supercar-models/" alt="Lamborghini" />
+            <input type="text" />
+        </div>
+    </body>
+</html>

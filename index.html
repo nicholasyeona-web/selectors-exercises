@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSS Selectors</title>
+        <style>
+            .container p {
+                color: red;
+            }
+            .container > p {
+                font-weight: bold;
+            }
+            p + p + p {
+                font-style: italic;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Descendant vs Child Selectors</h2>
+            <p>1 This is the First Paragraph</p>
+            <p>2 This is the Second Paragraph</p>
+            <p>2 This is the Third Paragraph</p>
+            <p>2 This is the Fourth Paragraph</p>
+            <div>
+                <p>3 This is the Fifth Paragraph</p>
+            </div>
+        </div>
+    </body>
+</html>
